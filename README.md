@@ -31,4 +31,4 @@ handwritten_character_recognition.py
 The model successfully recognizes handwritten digits and provides prediction accuracy along with performance metrics.
 ## Author
 Kusuma Likhitha Dabburi
-AI & ML Student 
+AI & ML Student
